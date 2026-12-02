@@ -49,3 +49,27 @@ btn.MouseButton1Click:Connect(function()
         result.Text = "LOSE!"
     end
 end)
+-- CLOSE UI BUTTON
+local closeBtn = Instance.new("TextButton")
+closeBtn.Size = UDim2.fromOffset(45,30)
+closeBtn.Position = UDim2.new(1,-50,0,5)
+closeBtn.Text = "X"
+closeBtn.Parent = frame
+
+-- OPEN UI BUTTON
+local openBtn = Instance.new("TextButton")
+openBtn.Size = UDim2.fromOffset(90,40)
+openBtn.Position = UDim2.new(0,10,0.5,0)
+openBtn.Text = "OPEN UMANG"
+openBtn.Visible = false
+openBtn.Parent = gui
+
+closeBtn.MouseButton1Click:Connect(function()
+    frame.Visible = false
+    openBtn.Visible = true
+end)
+
+openBtn.MouseButton1Click:Connect(function()
+    frame.Visible = true
+    openBtn.Visible = false
+end)
